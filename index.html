@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simplifying Compliance For Research Analysts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="logo" aria-label="Logo Home">
+        <img src="assets/logo.png" alt="Logo" class="logo__img" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-links__item nav-links__item--active">Home</a>
+        <a href="#about" class="nav-links__item">About Us</a>
+        <a href="#services" class="nav-links__item">Our Services</a>
+        <a href="#pricing" class="nav-links__item">Pricing</a>
+        <a href="#faq" class="nav-links__item">FAQ</a>
+        <a href="#contact" class="nav-links__item">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#contact" class="btn btn--primary btn--nav-cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Contact Us</span>
+        </a>
+
+        <button class="hamburger-btn" id="openMenuBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <img src="assets/hamburger-icon.png" alt="" class="hamburger-btn__icon" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= SLIDE-OVER MOBILE / TABLET DRAWER ================= -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true" inert>
+    <div class="mobile-drawer__header">
+      <a href="#" class="logo">
+        <img src="assets/logo.png" alt="Logo" class="logo__img logo__img--drawer" />
+      </a>
+      <button class="drawer-close-btn" id="closeMenuBtn" aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3B53D6" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mobile-drawer__list">
+      <li>
+        <a href="#home" class="mobile-drawer__link">
+          <img src="assets/nav-home.png" alt="" class="mobile-drawer__icon" aria-hidden="true" />
+          <span>Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="#about" class="mobile-drawer__link">
+          <img src="assets/nav-about.png" alt="" class="mobile-drawer__icon" aria-hidden="true" />
+          <span>About Us</span>
+        </a>
+      </li>
+      <li>
+        <a href="#services" class="mobile-drawer__link">
+          <img src="assets/nav-services.png" alt="" class="mobile-drawer__icon" aria-hidden="true" />
+          <span>Our Services</span>
+        </a>
+      </li>
+      <li>
+        <a href="#pricing" class="mobile-drawer__link">
+          <img src="assets/nav-pricing.png" alt="" class="mobile-drawer__icon" aria-hidden="true" />
+          <span>Pricing</span>
+        </a>
+      </li>
+      <li>
+        <a href="#faq" class="mobile-drawer__link">
+          <img src="assets/nav-faq.png" alt="" class="mobile-drawer__icon" aria-hidden="true" />
+          <span>FAQ</span>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" class="mobile-drawer__link">
+          <img src="assets/nav-contact.png" alt="" class="mobile-drawer__icon" aria-hidden="true" />
+          <span>Contact</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="mobile-drawer__footer">
+      <a href="#contact" class="btn btn--primary btn--full">Contact Us</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= SECTION 1: HERO ================= -->
+    <section id="home" class="hero">
+      <div class="container hero__grid">
+        <!-- Left Content Column -->
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Simplifying<br class="desktop-br" />
+            <span class="highlight-underline">
+              Compliance
+              <img src="assets/underline.png" alt="" class="highlight-underline__img" aria-hidden="true" />
+            </span>
+            For<br class="desktop-br" />
+            Research Analysts
+          </h1>
+
+          <p class="hero__subtitle">
+            Stay Focused On Your Insights—We'll Handle The Compliance. Our Expert
+            Solutions Ensure Your Research Practices Meet Every Regulatory
+            Requirement With Confidence And Ease
+          </p>
+
+          <ul class="hero__checklist">
+            <li class="hero__check-item">
+              <span class="check-badge" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>End-To-End Compliance Support</span>
+            </li>
+            <li class="hero__check-item">
+              <span class="check-badge" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>Regulatory Filings Made Simple</span>
+            </li>
+            <li class="hero__check-item">
+              <span class="check-badge" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>Tailored Solutions For Independent Analysts &amp; Firms</span>
+            </li>
+          </ul>
+
+          <div class="hero__cta-group">
+            <a href="#services" class="btn btn--primary btn--lg">Get Started</a>
+            <a href="#contact" class="btn btn--outline btn--lg">Book A Consultation</a>
+          </div>
+        </div>
+
+        <!-- Right Visual Column -->
+        <div class="hero__visual">
+          <div class="hero__illustration-wrapper">
+            <img
+              src="assets/hero-illustration.png"
+              alt="Research Analyst Compliance Specialist"
+              class="hero__img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: WHY COMPLIANCE MATTERS ================= -->
+    <section id="about" class="why-section">
+      <div class="container">
+        <!-- Top Header Row -->
+        <div class="why-section__header">
+          <div class="why-section__heading-wrap">
+            <h2 class="why-section__title">
+              Why <span class="text-primary">Compliance Matters</span><br class="desktop-br" />
+              For Research Analysts
+            </h2>
+            <img src="assets/loop-arrow.png" alt="" class="loop-arrow" aria-hidden="true" />
+          </div>
+
+          <p class="why-section__desc">
+            In Today's Regulatory Environment, Even A Small Oversight Can Lead To
+            Penalties, Reputational Risks, And Loss Of Client Trust. We Help Research
+            Analysts And Firms Navigate Complex Compliance Requirements So They
+            Can Focus On Delivering High-Quality Research Without Worry.
+          </p>
+        </div>
+
+        <!-- Bottom Two-Column Body -->
+        <div class="why-section__body">
+          <!-- Left Illustration Column -->
+          <div class="why-section__visual">
+            <img
+              src="assets/why-illustration.png"
+              alt="Analytics dashboard and researcher working on laptop"
+              class="why-section__img"
+            />
+          </div>
+
+          <!-- Decorative Chevrons -->
+          <div class="why-section__chevrons" aria-hidden="true">
+            <img src="assets/chevrons.png" alt="" />
+          </div>
+
+          <!-- Right Feature Cards Stack -->
+          <div class="why-section__cards">
+            <!-- Card 1 -->
+            <article class="feature-card">
+              <img src="assets/icon-clarity.png" alt="" class="feature-card__icon" aria-hidden="true" />
+              <div class="feature-card__body">
+                <h3 class="feature-card__title">Regulatory Clarity</h3>
+                <p class="feature-card__text">
+                  We Decode Complex Compliance Rules Into Simple, Actionable Steps.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="feature-card">
+              <img src="assets/icon-filings.png" alt="" class="feature-card__icon" aria-hidden="true" />
+              <div class="feature-card__body">
+                <h3 class="feature-card__title">Hassle-Free Filings Clarity</h3>
+                <p class="feature-card__text">
+                  From Registration To Ongoing Reporting—We Manage It End-To-End.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="feature-card">
+              <img src="assets/icon-protection.png" alt="" class="feature-card__icon" aria-hidden="true" />
+              <div class="feature-card__body">
+                <h3 class="feature-card__title">Risk Protection</h3>
+                <p class="feature-card__text">
+                  Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const openBtn = document.getElementById('openMenuBtn');
+    const closeBtn = document.getElementById('closeMenuBtn');
+    const drawer = document.getElementById('mobileDrawer');
+    const backdrop = document.getElementById('drawerBackdrop');
+    const drawerLinks = drawer.querySelectorAll('.mobile-drawer__link');
+    const desktopLinks = document.querySelectorAll('.nav-links__item');
+    const sections = document.querySelectorAll('section[id]');
+
+    function toggleDrawer(isOpen) {
+      if (!isOpen && drawer.contains(document.activeElement)) {
+        openBtn.focus();
+      }
+
+      drawer.classList.toggle('is-open', isOpen);
+      backdrop.classList.toggle('is-open', isOpen);
+      drawer.setAttribute('aria-hidden', String(!isOpen));
+      drawer.toggleAttribute('inert', !isOpen);
+      openBtn.setAttribute('aria-expanded', String(isOpen));
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+
+      if (isOpen) {
+        closeBtn.focus();
+      } else {
+        clearSlidingState();
+      }
+    }
+
+    function clearSlidingState() {
+      drawerLinks.forEach((link) => link.classList.remove('is-sliding'));
+    }
+
+    function setActiveDesktopLink(href) {
+      desktopLinks.forEach((link) => {
+        link.classList.toggle('nav-links__item--active', link.getAttribute('href') === href);
+      });
+    }
+
+    openBtn.addEventListener('click', () => toggleDrawer(true));
+    closeBtn.addEventListener('click', () => toggleDrawer(false));
+    backdrop.addEventListener('click', () => toggleDrawer(false));
+
+    drawer.addEventListener('touchmove', (e) => {
+      const touch = e.touches[0];
+      const hoveredEl = document.elementFromPoint(touch.clientX, touch.clientY);
+      const activeLink = hoveredEl ? hoveredEl.closest('.mobile-drawer__link') : null;
+
+      clearSlidingState();
+      if (activeLink) {
+        activeLink.classList.add('is-sliding');
+      }
+    }, { passive: true });
+
+    drawer.addEventListener('touchend', clearSlidingState);
+    drawer.addEventListener('touchcancel', clearSlidingState);
+
+    drawerLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        setActiveDesktopLink(link.getAttribute('href'));
+        clearSlidingState();
+        toggleDrawer(false);
+      });
+    });
+
+    desktopLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        setActiveDesktopLink(link.getAttribute('href'));
+      });
+    });
+
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveDesktopLink(`#${entry.target.id}`);
+          }
+        });
+      },
+      {
+        rootMargin: '-120px 0px -55% 0px',
+        threshold: 0
+      }
+    );
+
+    sections.forEach((section) => sectionObserver.observe(section));
+  </script>
+</body>
+</html>
