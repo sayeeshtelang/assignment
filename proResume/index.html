@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pro RESUME — Phase 1 Layout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= PAGE 1: NAVBAR & HERO ================= -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <img src="assets/logo.svg" alt="Pro Resume Logo" class="logo-img" />
+        <span class="logo-badge">Pro</span>
+        <span class="logo-text">RESUME</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#" class="active">Home</a>
+        <a href="#services">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#cta">Pricing</a>
+        <a href="#reviews">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#why" class="btn btn-outline btn-why-nav">Why Choose us</a>
+        <a href="#cta" class="btn btn-primary btn-contact-nav">
+          <svg class="btn-mail-icon" viewBox="0 0 20 16" width="15" height="12" aria-hidden="true">
+            <rect x="1" y="1" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7" />
+            <path d="M1.8 2.2L10 9l8.2-6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Contact</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Dropdown Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#">Home</a>
+      <a href="#services">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#why">Why Choose us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#cta">Pricing</a>
+      <a href="#cta">Contact</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="assets/hero-wave.svg" alt="" class="hero-wave" aria-hidden="true" />
+    <img src="assets/hero-dots.svg" alt="" class="hero-dots" aria-hidden="true" />
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Your Resume <span class="nowrap-desktop">Deserves</span><br class="hero-br-desktop" />
+          <span class="nowrap-desktop">a yes</span> let’s make it happen
+        </h1>
+        <p class="hero-desc">
+          If your resume isn’t getting responses, it’s time for an upgrade. Get an ATS-optimized
+          resume crafted by HR experts to help you land more interviews. Our resumes are designed
+          to get your foot in the door and place your name at the top of the shortlist
+        </p>
+        <div class="hero-buttons">
+          <a href="#cta" class="btn btn-primary btn-resume-pkg">
+            <span>Resume Package</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="#cta" class="btn btn-outline btn-contact-hero">Contact</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img
+          src="assets/hero-girl.svg"
+          alt="Student holding a laptop with resume rating and creation badges"
+          class="hero-img"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PAGE 2: WHAT YOU GET ================= -->
+  <section class="services" id="services">
+    <div class="section-header services-header">
+      <img src="assets/services-plane.svg" alt="" class="services-plane" aria-hidden="true" />
+      <img src="assets/hero-dots.svg" alt="" class="services-dots" aria-hidden="true" />
+
+      <span class="pill pill-light">What you Get</span>
+      <h2>
+        You’re not just <span>another applicant</span><br class="services-br-desktop" />
+        and your resume shouldn’t look like one
+      </h2>
+    </div>
+
+    <div class="cards-grid">
+      <article class="service-card">
+        <img src="assets/service-1.svg" alt="Resume format illustration" class="service-card-img" />
+        <div class="service-card-body">
+          <h3>A Resume Format That<br />Gets You Interviews</h3>
+          <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="assets/service-2.svg" alt="Cover letter style illustration" class="service-card-img" />
+        <div class="service-card-body">
+          <h3>A Cover Letter Style That<br />Stands Out Strong</h3>
+          <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="assets/service-3.svg" alt="LinkedIn profile illustration" class="service-card-img" />
+        <div class="service-card-body">
+          <h3>A LinkedIn Profile That<br />Works For You</h3>
+          <p>Attract the right eyes, start conversations, and show up in recruiter searches</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="assets/service-4.svg" alt="Interview strategy illustration" class="service-card-img" />
+        <div class="service-card-body">
+          <h3>An Interview Strategy That<br />Builds Confidence</h3>
+          <p>Interview preparation with real HR professionals so you speak clearly confidently</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= PAGE 3: WHY THIS WORKS ================= -->
+  <section class="why-section" id="why">
+    <div class="section-header dark why-header">
+      <span class="pill pill-dark why-pill">Why Choose Us</span>
+      <h2>Why This <span>Works</span> for You</h2>
+      <div class="why-heading-line" aria-hidden="true"></div>
+    </div>
+
+    <div class="why-inner">
+      <div class="why-cards">
+        <div class="why-card" data-step="01">
+          <div class="why-icon-wrap">
+            <img src="assets/why-icon-1.svg" alt="" class="why-icon-img" aria-hidden="true" />
+          </div>
+          <div class="why-card-text">
+            <h3>Built by HR Experts Who Know What Works</h3>
+            <p>You’ll be guided by someone who’s been on the other side of the hiring table</p>
+          </div>
+        </div>
+
+        <div class="why-card" data-step="02">
+          <div class="why-icon-wrap">
+            <img src="assets/why-icon-2.svg" alt="" class="why-icon-img" aria-hidden="true" />
+          </div>
+          <div class="why-card-text">
+            <h3>Tailored to Your Role, Industry &amp; Experience</h3>
+            <p>Whether you’re starting out or aiming for a leadership role, your resume will reflect your path</p>
+          </div>
+        </div>
+
+        <div class="why-card" data-step="03">
+          <div class="why-icon-wrap">
+            <img src="assets/why-icon-3.svg" alt="" class="why-icon-img" aria-hidden="true" />
+          </div>
+          <div class="why-card-text">
+            <h3>Designed to Beat Hiring Software (ATS)</h3>
+            <p>No more guessing. Your resume will be formatted and written to pass automated filters with ease</p>
+          </div>
+        </div>
+
+        <div class="why-card" data-step="04">
+          <div class="why-icon-wrap">
+            <img src="assets/why-icon-4.svg" alt="" class="why-icon-img" aria-hidden="true" />
+          </div>
+          <div class="why-card-text">
+            <h3>Results You Can Measure</h3>
+            <p>95% of clients land interview calls within just 30 days</p>
+          </div>
+        </div>
+      </div>
+
+      <img
+        src="assets/why-section.svg"
+        alt="Illustration showing why HR-crafted resumes work"
+        class="why-img"
+      />
+    </div>
+  </section>
+
+  <!-- ================= PAGE 4: CLIENT SUCCESS STORIES ================= -->
+  <section class="reviews" id="reviews">
+    <img src="assets/reviews-pattern-top-right.svg" alt="" class="reviews-pattern-top-right" aria-hidden="true" />
+    <img src="assets/reviews-pattern-rest.svg" alt="" class="reviews-pattern-rest" aria-hidden="true" />
+
+    <div class="section-header">
+      <span class="pill pill-blue">Reviews</span>
+      <h2>Client <span>success</span> Stories</h2>
+    </div>
+
+    <div class="review-box">
+      <div class="review-profile">
+        <img src="assets/anjali-avatar.svg" alt="Anjali M." class="review-avatar" />
+        <h3>Anjali M.</h3>
+        <p class="role">Certified Project Coordinator</p>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="verified-text">5/5 - Verified Purchase</p>
+        <span class="pill pill-soft">Verified Reviews</span>
+      </div>
+
+      <div class="review-content">
+        <div class="key-outcomes">
+          <small>Key Outcomes</small>
+          <h3>50+ Applications, 0 Calls - 3 interviews in 1 week!</h3>
+        </div>
+        <p class="quote">
+          “Before finding this resume service, I was stuck in a frustrating job search loop. I kept
+          applying but never heard back—over 50 applications and not even one call. I was starting
+          to lose hope. But after getting my resume professionally rewritten and optimized for ATS,
+          things changed dramatically. Within just one week of using my new resume, I landed three
+          interviews! The quality, structure, and phrasing of the resume made such a huge difference.
+          It finally represented my skills in a way that recruiters could immediately understand. I
+          highly recommend this to anyone who feels invisible in the job market.”
+        </p>
+        <div class="review-footer">
+          <a href="#reviews" class="view-all">View All Reviews &#9662;</a>
+          <div class="review-arrows">
+            <button class="arrow-btn prev" aria-label="Previous">&lt;</button>
+            <button class="arrow-btn next" aria-label="Next">&gt;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PAGE 5: WHY AI-GENERATED RESUMES ================= -->
+  <section class="ai-section" id="ai">
+    <div class="ai-top">
+      <h2>Why <span>AI-Generated Resumes</span><br />Will Hold You Back</h2>
+      <p>
+        If your resume isn’t getting responses, it’s time for an upgrade. Get an ATS-optimized
+        resume crafted by HR experts to help you land more interviews. Our resumes are designed
+        to get your foot in the door and place your name at the top of the shortlist
+      </p>
+    </div>
+
+    <div class="ai-inner">
+      <img
+        src="assets/ai-section.svg"
+        alt="Comparison illustration showing why AI-generated resumes fall short"
+        class="ai-img"
+      />
+
+      <div class="ai-cards">
+        <div class="ai-card">
+          <div class="ai-icon-wrap">
+            <img src="assets/ai-icon-1.svg" alt="" class="ai-icon" aria-hidden="true" />
+          </div>
+          <div class="ai-card-text">
+            <h3>Context Matters</h3>
+            <p>AI can’t understand why your experience matters or how it connects to the job you’re targeting</p>
+          </div>
+        </div>
+
+        <div class="ai-card">
+          <div class="ai-icon-wrap">
+            <img src="assets/ai-icon-2.svg" alt="" class="ai-icon" aria-hidden="true" />
+          </div>
+          <div class="ai-card-text">
+            <h3>Your True Voice</h3>
+            <p>Templates create cold, robotic text that fails to capture your brand and confidence.</p>
+          </div>
+        </div>
+
+        <div class="ai-card">
+          <div class="ai-icon-wrap">
+            <img src="assets/ai-icon-3.svg" alt="" class="ai-icon" aria-hidden="true" />
+          </div>
+          <div class="ai-card-text">
+            <h3>Strategic Positioning</h3>
+            <p>AI doesn’t know how to frame your strengths to make you stand out in a competitive pool</p>
+          </div>
+        </div>
+
+        <div class="ai-card">
+          <div class="ai-icon-wrap">
+            <img src="assets/ai-icon-4.svg" alt="" class="ai-icon" aria-hidden="true" />
+          </div>
+          <div class="ai-card-text">
+            <h3>Ultimate Adaptability</h3>
+            <p>Templates can’t adjust your story to different roles, industries, or growth stages</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PAGE 6: CTA BANNER & FOOTER ================= -->
+  <footer class="footer-section" id="cta">
+    <div class="cta-wrap">
+      <div class="cta-frame">
+        <img src="assets/cta-wave.svg" alt="" class="cta-wave-bg" aria-hidden="true" />
+
+        <div class="cta-content">
+          <h2>RECRUITERS IGNORING YOU?<br />ATS-optimized resumes change everything.</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vel os lorem vitae
+            trupis interdum interdum dictum. Aliquam erat volutpat.
+          </p>
+          <div class="cta-buttons">
+            <a href="#" class="btn btn-primary btn-book">Book a free consultation</a>
+            <a href="#services" class="btn btn-outline btn-browse">browse our resume packages</a>
+          </div>
+        </div>
+
+        <img
+          src="assets/cta-lady.svg"
+          alt="HR specialist on a video call working at a laptop"
+          class="cta-img"
+        />
+      </div>
+    </div>
+
+    <img src="assets/footer-resume-bg.svg" alt="" class="footer-resume-bg" aria-hidden="true" />
+
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="assets/logo.svg" alt="Pro Resume Logo" class="logo-img" />
+          <span class="logo-badge">Pro</span>
+          <span class="logo-text white">RESUME</span>
+        </div>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vel lorem vitae turpis
+          interdum dictum. Aliquam erat volutpat.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#">&rsaquo; Home</a>
+        <a href="#services">&rsaquo; About us</a>
+        <a href="#services">&rsaquo; Our Services</a>
+        <a href="#cta">&rsaquo; Pricing</a>
+        <a href="#">&rsaquo; Blog</a>
+        <a href="#cta">&rsaquo; Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#">&rsaquo; Privacy Policy</a>
+        <a href="#">&rsaquo; Disclaimer</a>
+        <a href="#">&rsaquo; Refund Policy</a>
+        <a href="#why">&rsaquo; Why Choose us</a>
+        <a href="#reviews">&rsaquo; FAQ</a>
+      </div>
+
+      <div class="footer-col footer-connect">
+        <h4>Get Connected</h4>
+        <div class="socials">
+          <a href="#" class="social-box" aria-label="Facebook">
+            <img src="assets/icon-facebook.svg" alt="" class="social-icon" aria-hidden="true" />
+          </a>
+          <a href="#" class="social-box" aria-label="Twitter">
+            <img src="assets/icon-tumblr.svg" alt="" class="social-icon" aria-hidden="true" />
+          </a>
+          <a href="#" class="social-box" aria-label="LinkedIn">
+            <img src="assets/icon-linkedin.svg" alt="" class="social-icon" aria-hidden="true" />
+          </a>
+          <a href="#" class="social-box" aria-label="YouTube">
+            <img src="assets/icon-youtube.svg" alt="" class="social-icon" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2026 Pro Resume. All rights reserved
+    </div>
+  </footer>
+
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburgerBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
